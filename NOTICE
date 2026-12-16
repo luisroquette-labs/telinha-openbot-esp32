@@ -1,0 +1,14 @@
+Telinha do OpenBot para ESP32
+
+Projeto independente. Não é um produto oficial do OpenBot nem da Waveshare.
+
+firmware/main/board.c, firmware/main/ch32v003_exio.c, firmware/main/ch32v003_exio.h e
+firmware/sdkconfig.defaults derivam da família Muse Gadget SDK
+(https://github.com/facebookincubator/muse-gadget-sdk, Apache License 2.0) e foram
+modificados para a placa Waveshare ESP32-S3-Touch-LCD-7B.
+
+As fontes em firmware/main/fonts são geradas da Inter (SIL Open Font License 1.1);
+a licença está em firmware/main/fonts/LICENSE-Inter.txt.
+
+Os mascotes são desenhados pelo pacote @norbert_bodziony/bloub (MIT), baixado na instalação.
+As demais dependências também são baixadas na instalação, cada uma com a sua licença.

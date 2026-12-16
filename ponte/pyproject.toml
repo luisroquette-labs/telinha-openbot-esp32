@@ -1,0 +1,32 @@
+[project]
+name = "bridge-openbot"
+version = "0.1.0"
+description = "Ponte entre o OpenBot e a telinha ESP32"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = [
+    "cryptography>=50.0.2",
+    "httpx>=0.29.0",
+    "mcp>=1.2",
+    "pillow>=13.0.0",
+    "pyserial>=3.5",
+    "websockets>=17.4",
+]
+
+[project.scripts]
+bridge-openbot = "bridge_openbot.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.10.10,<0.11.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

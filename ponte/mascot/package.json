@@ -1,0 +1,22 @@
+{
+  "name": "mascot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild web/entry.js --bundle --format=esm --platform=browser --loader:.webp=file --loader:.png=file --outdir=web/dist --log-level=warning && ln -sfn ../../node_modules/@norbert_bodziony/bloub/dist/package/assets web/dist/assets"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@norbert_bodziony/bloub": "0.7.0",
+    "@solidjs/web": "2.0.3",
+    "esbuild": "0.25.12",
+    "pngjs": "7.0.0",
+    "puppeteer-core": "24.10.2",
+    "solid-js": "2.0.3"
+  },
+  "private": true
+}

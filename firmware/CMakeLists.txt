@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+if(NOT DESK_VERSION)
+    set(DESK_VERSION "0.2.4")
+endif()
+set(PROJECT_VER "${DESK_VERSION}")
+project(openbot-desk)

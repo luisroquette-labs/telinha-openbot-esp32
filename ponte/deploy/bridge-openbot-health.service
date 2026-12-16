@@ -1,0 +1,6 @@
+[Unit]
+Description=OpenBot Desk bridge health check (self-heals: restarts the bridge, never mails)
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'curl -fsS --max-time 5 http://127.0.0.1:8766/healthz | grep -q "\\"ok\\": true" || { logger -p user.err -t bridge-openbot-health "bridge-openbot unhealthy: restarting"; systemctl restart bridge-openbot; exit 1; }'
