@@ -284,6 +284,5 @@ async def test_schema_drift_at_runtime_reports_degraded(tmp_path):
 
 
 def test_required_covers_member_resolution():
-    from bridge_openbot.mascot import mascot_look
-from bridge_openbot.source_openbot import REQUIRED
+    from bridge_openbot.source_openbot import REQUIRED
     assert "updated_at" in REQUIRED["projection_thread_reads"]

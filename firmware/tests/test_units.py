@@ -197,7 +197,7 @@ class Units(unittest.TestCase):
         self.assertIn("OTA_ATTEMPTS", src)
 
     def test_ota_streams_to_flash(self):
-        # REGRESSION the image went into a 1.6 MB PSRAM buffer that needed a 2.1 MB free
+        # REGRESSION: the image went into a 1.6 MB PSRAM buffer that needed a 2.1 MB free
         # block; once the mascot caches filled (largest block 966 KB) every update failed forever
         src = (ROOT / "main" / "ota.c").read_text()
         dl = src[src.index("static bool download("):]
